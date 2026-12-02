@@ -339,12 +339,33 @@ As can be seen above, the new UI is symmetrical, allowing both players to assign
 
 
 ## Moving Forward --- Close to the Finish Line
-I am looking forward to present the new, more unique prototypes to Pippin this week. I am curious to know what he will say about each, since they all present very different sides tothe same project. Once this feed back is given, I think that one of the most important things we can do moving forward is to finally do some user testing with what we have so far. We have more than enough content now to recieve feedback about what testers find the most interesting both visually and mechanically about the different prototypes. 
+I am looking forward to present the new, more unique prototypes to Pippin this week. I am curious to know what he will say about each, since they all present very different sides to the same project. Once this feed back is given, I think that one of the most important things we can do moving forward is to finally do some user testing with what we have so far. We have more than enough content now to recieve feedback about what testers find the most interesting both visually and mechanically about the different prototypes. 
 
 Nearing the finish line, I can see us iterating and refining what we have. I think the final presentation will look like a timeline of exploration of sorts. We'll have so many different types of prototypes, some in video format, some interactable and some static images, that I think it would be interesting to show to viewers the process of ideation while encouraing hand-on interaction.
 
 That having been said, to get there I imagine the next few weeks will look like:
-- Choose our favovrite aspects of each team emeber's prototype and refine/ combine them
+- Choose our favorite aspects of each team member's prototype and refine/ combine them
 - Deciding on a title for the project
 - Begin user testing and feedback on the versions of the project we currently have
 - Update living, learning contract
+
+### Journal Entry 10 | Week 11 ---One week to go!
+
+## Meeting with Pippin
+
+This week's meeting with Pippin went extremely well! He was very impressed with the wide range of prototypes and with the amount of ground they covered concept-wise. It's interesting that most of the semester we were focused on making something clean, concise and playable and it was our most strange, sometimes sketchiest, concepts that he liked the most. In fact, he said that other than a bit of polishing, he considered the project pretty much done, an exciting thought.
+
+## Left to do: user testing and demo visuals
+
+Now, just because Pippin considered the project close to the finish line does not mean that we don't have work to do still. For example, one of the main things left to do is the user testing, which was one of the main topics discussed. Mainly, we discussed the challenges we faced in terms of getting the user feedback we wanted. Pippin pointed out that giving context for the projext was key, since we are specifically looking for their ideas regarding how the concepts could potentially encourage/inhibit creativity, and not wether or not it feels responsive/looks good or even if the UI is 'confusing' or not. In other words, we specifically want feedback on the philosophical aspects of the prototypes, and not so much the physical ones.
+
+Next, we also have to start thinking about the way we want to display our project. Since the project itself is a culmination of multiple prototypes, we decided it would be best to have multiple screens/monitors to show them all. However, we must also think about the size of each monitor, since this will allow us to put more emphasis on certain prototypes, and the 'flow' of the demo. This 'flow' is important for the story we want to tell with our work, and thinkng about this seriously will allow us to comunicate Pippin's philosophy towards the project more accurately. 
+
+Knowing that this would be a very busy week for both myself and the other group members, and seeing that we are very close to finishing what we want to have for the end of semester, I knew I would have to give myself a bit of a break progress-wise. However, I still plan on polishing up some of my prototypes for presenting, doing the user testing and creating some sketches for a possible layout before next week. We also should think of a possible title and pitch them to Pippin!
+
+To do:
+- make plans for the final display
+- Do user testing
+- think of a working title
+- (if time permits) perform a final polish on the prototypes
+
