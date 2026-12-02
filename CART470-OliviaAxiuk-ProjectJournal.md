@@ -366,6 +366,7 @@ Knowing that this would be a very busy week for both myself and the other group 
 To do:
 - make plans for the final display
 - Do user testing
+- Update Living Learning contract
 - think of a working title
 - (if time permits) perform a final polish on the prototypes
 
