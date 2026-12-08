@@ -331,17 +331,17 @@ My first concept was more or less successful, I think. I developed off of my las
 
   ![](media/Alternate_gameExample.png)
 
-While I liked this version, I wanted to rally push the new concept further into a direction we hadn't developed yet. I was inspired my Hanif's Figma sketch of a UI which was set up like a competitive game amd by the in-class experience the group had playing Nolan's version of Pong, using our arms to move the paddles and compete. My final concept combined these two ideas into one and returned to the original "techno-zen" design style but with a playful twist.
+While I liked this version, I wanted to rally push the new concept further into a direction we hadn't developed yet. I was inspired my Hanif's Figma sketch of a UI which was set up like a competitive game and by the in-class experience the group had playing Nolan's version of Pong, using our arms to move the paddles and compete. My final concept combined these two ideas into one and returned to the original "techno-zen" design style but with a playful twist.
   
   ![](media/VS_gameExample.png)
 
-As can be seen above, the new UI is symmetrical, allowing both players to assign alternative inputs to anything in the game space (including the other player's paddle) as well as basic editng tools such a sliders for the paddle sizes and a button to add balls and to increase the "bounce" of each as well. I also thought that it might be interesting to add sliders for the sensitivity of each alternative input, increasing or decreasing their ease of use. I imagine that this sort of competitive environment could bring about unexpected outcomes and encourage accidental radical exploration.
+As can be seen above, the new UI is symmetrical, allowing both players to assign alternative inputs to anything in the game space (including the other player's paddle) as well as basic editing tools such a sliders for the paddle sizes and a button to add balls and to increase the "bounce" of each as well. I also thought that it might be interesting to add sliders for the sensitivity of each alternative input, increasing or decreasing their ease of use. I imagine that this sort of competitive environment could bring about unexpected outcomes and encourage accidental radical exploration.
 
 
 ## Moving Forward --- Close to the Finish Line
-I am looking forward to present the new, more unique prototypes to Pippin this week. I am curious to know what he will say about each, since they all present very different sides to the same project. Once this feed back is given, I think that one of the most important things we can do moving forward is to finally do some user testing with what we have so far. We have more than enough content now to recieve feedback about what testers find the most interesting both visually and mechanically about the different prototypes. 
+I am looking forward to present the new, more unique prototypes to Pippin this week. I am curious to know what he will say about each, since they all present very different sides to the same project. Once this feed back is given, I think that one of the most important things we can do moving forward is to finally do some user testing with what we have so far. We have more than enough content now to receive feedback about what testers find the most interesting both visually and mechanically about the different prototypes. 
 
-Nearing the finish line, I can see us iterating and refining what we have. I think the final presentation will look like a timeline of exploration of sorts. We'll have so many different types of prototypes, some in video format, some interactable and some static images, that I think it would be interesting to show to viewers the process of ideation while encouraing hand-on interaction.
+Nearing the finish line, I can see us iterating and refining what we have. I think the final presentation will look like a timeline of exploration of sorts. We'll have so many different types of prototypes, some in video format, some interactable and some static images, that I think it would be interesting to show to viewers the process of ideation while encouraging hand-on interaction.
 
 That having been said, to get there I imagine the next few weeks will look like:
 - Choose our favorite aspects of each team member's prototype and refine/ combine them
@@ -357,9 +357,9 @@ This week's meeting with Pippin went extremely well! He was very impressed with 
 
 ## Left to do: user testing and demo visuals
 
-Now, just because Pippin considered the project close to the finish line does not mean that we don't have work to do still. For example, one of the main things left to do is the user testing, which was one of the main topics discussed. Mainly, we discussed the challenges we faced in terms of getting the user feedback we wanted. Pippin pointed out that giving context for the projext was key, since we are specifically looking for their ideas regarding how the concepts could potentially encourage/inhibit creativity, and not wether or not it feels responsive/looks good or even if the UI is 'confusing' or not. In other words, we specifically want feedback on the philosophical aspects of the prototypes, and not so much the physical ones.
+Now, just because Pippin considered the project close to the finish line does not mean that we don't have work to do still. For example, one of the main things left to do is the user testing, which was one of the main topics discussed. Mainly, we discussed the challenges we faced in terms of getting the user feedback we wanted. Pippin pointed out that giving context for the project was key, since we are specifically looking for their ideas regarding how the concepts could potentially encourage/inhibit creativity, and not whether or not it feels responsive/looks good or even if the UI is 'confusing' or not. In other words, we specifically want feedback on the philosophical aspects of the prototypes, and not so much the physical ones.
 
-Next, we also have to start thinking about the way we want to display our project. Since the project itself is a culmination of multiple prototypes, we decided it would be best to have multiple screens/monitors to show them all. However, we must also think about the size of each monitor, since this will allow us to put more emphasis on certain prototypes, and the 'flow' of the demo. This 'flow' is important for the story we want to tell with our work, and thinkng about this seriously will allow us to comunicate Pippin's philosophy towards the project more accurately. 
+Next, we also have to start thinking about the way we want to display our project. Since the project itself is a culmination of multiple prototypes, we decided it would be best to have multiple screens/monitors to show them all. However, we must also think about the size of each monitor, since this will allow us to put more emphasis on certain prototypes, and the 'flow' of the demo. This 'flow' is important for the story we want to tell with our work, and thinking about this seriously will allow us to communicate Pippin's philosophy towards the project more accurately. 
 
 Knowing that this would be a very busy week for both myself and the other group members, and seeing that we are very close to finishing what we want to have for the end of semester, I knew I would have to give myself a bit of a break progress-wise. However, I still plan on polishing up some of my prototypes for presenting, doing the user testing and creating some sketches for a possible layout before next week. We also should think of a possible title and pitch them to Pippin!
 
@@ -374,11 +374,11 @@ To do:
 
 ## Presenting Prototypes
 
-With one week left before the presentation, our biggest task as a group was to find interesting and engaging ways to present our prototype iterations. Since we had multiple different prototypes to present, we knew we wanted to emphazise the ideation process rather than simply presenting the most refined prototypes.
+With one week left before the presentation, our biggest task as a group was to find interesting and engaging ways to present our prototype iterations. Since we had multiple different prototypes to present, we knew we wanted to emphasize the ideation process rather than simply presenting the most refined prototypes.
 
-What we decided to do was to take similar prototypes and group them together, for example, Julia's Tarot-based prototypes were combined into one station where both video prototypes could be viewed. Meanwhile, Hanif and Nolan opted to present their interactive prototypes live so that the viewers could experience their interactiviy in real time. To make the display interesting, we decided that our first, most polished, video prototype would be presented on a large screen, rented from the CDA, due to it accurately representing the general energy and values of the project overall. 
+What we decided to do was to take similar prototypes and group them together, for example, Julia's Tarot-based prototypes were combined into one station where both video prototypes could be viewed. Meanwhile, Hanif and Nolan opted to present their interactive prototypes live so that the viewers could experience their interactivity in real time. To make the display interesting, we decided that our first, most polished, video prototype would be presented on a large screen, rented from the CDA, due to it accurately representing the general energy and values of the project overall. 
 
-In my case, I was tasked with making a digital gallery for our visual prototypes. I think that it came out well as a presentation choice, including otherwise static images in an interactive context makes the experince more engaging, while accurately representing the change each iteration went through. 
+In my case, I was tasked with making a digital gallery for our visual prototypes. I think that it came out well as a presentation choice, including otherwise static images in an interactive context makes the experience more engaging, while accurately representing the change each iteration went through. 
 
 The link to the gallery: https://www.figma.com/proto/yVoNGVahi72yoLdVsUftWY/CART470-Digital-Gallery?node-id=1-2&viewport=-190%2C334%2C0.1&t=CgYK836gjShb3HYW-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2&page-id=0%3A1
 
@@ -388,7 +388,7 @@ The link to the gallery: https://www.figma.com/proto/yVoNGVahi72yoLdVsUftWY/CART
 
   ![](media/gallery_view.png)
 
-  When clicking on a chapter, a viewer can browse through the different prototypes from each, recieving a little extra information through short descriptions. 
+  When clicking on a chapter, a viewer can browse through the different prototypes from each, receiving a little extra information through short descriptions. 
 
   ![](media/gallery_nextChapter.png)
 
@@ -400,11 +400,11 @@ The link to the gallery: https://www.figma.com/proto/yVoNGVahi72yoLdVsUftWY/CART
 
   Hanif decided to take on the user testing tasks, and we agreed that due to the limited amount of time left for the project, the interactive tool-based prototype was the most important to test, due to it having the core functionality, the ability to iterate on and edit "Pong" live.
 
-  Hanif's finding were interesting, overall the experience of the testers was good, finding the program enjoyable to interact with. However, both testers found that there lacked a way to pause the game and expressed a bit of confusion when it came to the way that the program only applied the new settings to a newly added ball, and not the most recently added. Interestingly, the users expressed that they did not feel like they 'learned anything new about game design.' However, I do not see this as a negative thing for our project. Pippin's ideal use sitution for this would be in an academic setting, where students would need to think critically about the process of using the program. It would've been interesting to test the prototype in such an academic setting, however, this was unfortunately not pheasible within the time constraints we were under, though interesting no less.
+  Hanif's finding were interesting, overall the experience of the testers was good, finding the program enjoyable to interact with. However, both testers found that there lacked a way to pause the game and expressed a bit of confusion when it came to the way that the program only applied the new settings to a newly added ball, and not the most recently added. Interestingly, the users expressed that they did not feel like they 'learned anything new about game design.' However, I do not see this as a negative thing for our project. Pippin's ideal use situation for this would be in an academic setting, where students would need to think critically about the process of using the program. It would've been interesting to test the prototype in such an academic setting, however, this was unfortunately not feasible within the time constraints we were under, though interesting no less.
 
   As well, an update to the living learning contract is needed soon to accurately represent our final goals.
 
-## The Upcoming Presentatin
+## The Upcoming Presentation
 
 The presentation will be a continued learning experience for this project. It will be very interesting to hear our peer's thoughts on the different prototypes, in a way extending the prototyping process even after we consider it "done."
 
