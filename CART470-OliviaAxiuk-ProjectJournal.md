@@ -370,3 +370,42 @@ To do:
 - think of a working title
 - (if time permits) perform a final polish on the prototypes
 
+### Journal Entry 11 | Week 12 ---Before the presentation
+
+## Presenting Prototypes
+
+With one week left before the presentation, our biggest task as a group was to find interesting and engaging ways to present our prototype iterations. Since we had multiple different prototypes to present, we knew we wanted to emphazise the ideation process rather than simply presenting the most refined prototypes.
+
+What we decided to do was to take similar prototypes and group them together, for example, Julia's Tarot-based prototypes were combined into one station where both video prototypes could be viewed. Meanwhile, Hanif and Nolan opted to present their interactive prototypes live so that the viewers could experience their interactiviy in real time. To make the display interesting, we decided that our first, most polished, video prototype would be presented on a large screen, rented from the CDA, due to it accurately representing the general energy and values of the project overall. 
+
+In my case, I was tasked with making a digital gallery for our visual prototypes. I think that it came out well as a presentation choice, including otherwise static images in an interactive context makes the experince more engaging, while accurately representing the change each iteration went through. 
+
+The link to the gallery: https://www.figma.com/proto/yVoNGVahi72yoLdVsUftWY/CART470-Digital-Gallery?node-id=1-2&viewport=-190%2C334%2C0.1&t=CgYK836gjShb3HYW-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2&page-id=0%3A1
+
+  ![](media/gallery_tree.png)
+
+  The gallery opens up to a 'family tree' inspired representation of the visual prototypes, demonstrating how each derived from each other.
+
+  ![](media/gallery_view.png)
+
+  When clicking on a chapter, a viewer can browse through the different prototypes from each, recieving a little extra information through short descriptions. 
+
+  ![](media/gallery_nextChapter.png)
+
+  Once at the end of the chapter, a viewer can automatically see the next one and continue exploring. Should someone want to go back to the tree page or should someone leave the gallery on a random page, it is easy to return to the Tree page and restart.
+
+  ## Tying up loose ends -- User testing
+
+  Reviewing the task list from last week, there are a few more updates to give with regards to the user testing.
+
+  Hanif decided to take on the user testing tasks, and we agreed that due to the limited amount of time left for the project, the interactive tool-based prototype was the most important to test, due to it having the core functionality, the ability to iterate on and edit "Pong" live.
+
+  Hanif's finding were interesting, overall the experience of the testers was good, finding the program enjoyable to interact with. However, both testers found that there lacked a way to pause the game and expressed a bit of confusion when it came to the way that the program only applied the new settings to a newly added ball, and not the most recently added. Interestingly, the users expressed that they did not feel like they 'learned anything new about game design.' However, I do not see this as a negative thing for our project. Pippin's ideal use sitution for this would be in an academic setting, where students would need to think critically about the process of using the program. It would've been interesting to test the prototype in such an academic setting, however, this was unfortunately not pheasible within the time constraints we were under, though interesting no less.
+
+  As well, an update to the living learning contract is needed soon to accurately represent our final goals.
+
+## The Upcoming Presentatin
+
+The presentation will be a continued learning experience for this project. It will be very interesting to hear our peer's thoughts on the different prototypes, in a way extending the prototyping process even after we consider it "done."
+
+
